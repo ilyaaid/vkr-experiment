@@ -1,0 +1,1 @@
+{"name":"rendering-stand-runner","private":true,"version":"1.0.0","scripts":{"experiment":"node run.js","analyze":"node analyze.js"},"dependencies":{"playwright":"1.65.2"}}
