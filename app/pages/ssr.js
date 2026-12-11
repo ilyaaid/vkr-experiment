@@ -1,5 +1,5 @@
-import catalog from '../lib/catalogData';
-import Catalog from '../lib/CatalogView';
+import catalog from "../lib/catalogData";
+import Catalog from "../lib/CatalogView";
 
 export async function getServerSideProps() {
   return { props: { catalog } };

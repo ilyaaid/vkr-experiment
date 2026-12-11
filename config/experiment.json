@@ -3,8 +3,12 @@
   "repetitions": 10,
   "aa_repetitions": 10,
   "base_url": "http://sut:3000",
-  "routes": {"csr": "/csr", "ssr": "/ssr"},
-  "network": {"latency_ms": 150, "download_mbit_s": 1.6, "upload_mbit_s": 0.75},
-  "viewport": {"width": 1365, "height": 768},
+  "routes": { "csr": "/csr", "ssr": "/ssr" },
+  "network": {
+    "latency_ms": 150,
+    "download_mbit_s": 1.6,
+    "upload_mbit_s": 0.75
+  },
+  "viewport": { "width": 1365, "height": 768 },
   "navigation_timeout_ms": 30000
 }
